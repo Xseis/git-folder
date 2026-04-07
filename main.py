@@ -3,7 +3,7 @@ import time
 
 app = f.Flask(__name__)
 
-time.sleep(99999999999999999999999999999999999999999999999999999999999999999999999999)
+time.sleep(9)
 
 @app.route('/')
 def index():
