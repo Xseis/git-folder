@@ -8,6 +8,6 @@ def index():
 
 @app.route('/help')
 def help():
-    return "Hii, helloo."
+    return "Hii, helloo"
 
 app.run()
